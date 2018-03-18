@@ -1,5 +1,4 @@
-# Welcome to the pypiano wiki!
-
+Welcome to the pypiano wiki!<br>
 This application makes you to be easy to read musical scores rapidly.
 
 ## Screenshots
@@ -10,6 +9,7 @@ This application makes you to be easy to read musical scores rapidly.
 
 1. Checkout resources to your local storage.
 2. Run following command on your terminal.
+
 `$ python pypiano.py`
 
 ## Preparations
