@@ -1,4 +1,3 @@
-Welcome to the pypiano wiki!<br>
 This application makes you to be easy to read musical scores rapidly.
 
 ## Screenshots
