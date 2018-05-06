@@ -1,4 +1,19 @@
 Welcome to the PyPiano wiki!<br>
+
+## Introduction
+
+you need to say torasuke "add me to collaborator!".
+
+## Preparation
+
+$ git clone [the URI] <br />
+$ git checkout -b [your workspace name]<br />
+
+## Work
+
+## Cleanup
+
+<hr>
 This application makes you to be easy to read musical scores rapidly.
 
 ## Screenshots
